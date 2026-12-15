@@ -357,14 +357,17 @@ On first use, upload a research PDF through the Dashboard. PaperMind will proces
 
 ## Screenshots
 
-Application screenshots will be added to showcase the main PaperMind interfaces.
+### Dashboard
+![PaperMind Dashboard](frontend/public/screenshots/dashboard.png)
 
-| Interface | Description |
-|---|---|
-| **Dashboard** | Overview and research paper upload. |
-| **Research Library** | Manage uploaded research documents. |
-| **Research Chat** | Ask questions and explore evidence from papers. |
-| **Compare Papers** | Generate integrated comparisons between two research papers. |
+### Research Library
+![Research Library](frontend/public/screenshots/research-library.png)
+
+### Research Chat
+![Research Chat](frontend/public/screenshots/research-chat.png)
+
+### Compare Papers
+![Compare Papers](frontend/public/screenshots/compare-papers.png)
 
 ## Evaluation
 
