@@ -1,0 +1,83 @@
+
+[
+  {
+    "question": "What is multi-head attention?",
+    "relevant_chunk_ids": ["attention_is_all_you_need_12", "attention_is_all_you_need_13"]
+  },
+  {
+    "question": "How does scaled dot-product attention work?",
+    "relevant_chunk_ids": ["attention_is_all_you_need_10"]
+  },
+  {
+    "question": "How many parallel attention heads were used in the Transformer?",
+    "relevant_chunk_ids": ["attention_is_all_you_need_13"]
+  },
+  {
+    "question": "What is the Transformer architecture?",
+    "relevant_chunk_ids": ["attention_is_all_you_need_7", "attention_is_all_you_need_8"]
+  },
+  {
+    "question": "Why did the authors introduce the Transformer architecture?",
+    "relevant_chunk_ids": ["attention_is_all_you_need_2", "attention_is_all_you_need_4"]
+  },
+  {
+    "question": "What are the main components of the Transformer encoder and decoder?",
+    "relevant_chunk_ids": ["attention_is_all_you_need_8"]
+  },
+  {
+    "question": "What is positional encoding?",
+    "relevant_chunk_ids": ["attention_is_all_you_need_17"]
+  },
+  {
+    "question": "Why does the Transformer need positional encoding?",
+    "relevant_chunk_ids": ["attention_is_all_you_need_17"]
+  },
+  {
+    "question": "What is the purpose of residual connections in the Transformer?",
+    "relevant_chunk_ids": ["attention_is_all_you_need_8"]
+  },
+  {
+    "question": "What is layer normalization?",
+    "relevant_chunk_ids": ["attention_is_all_you_need_8"]
+  },
+  {
+    "question": "What is the difference between self-attention and encoder-decoder attention?",
+    "relevant_chunk_ids": ["attention_is_all_you_need_14"]
+  },
+  {
+    "question": "What is the purpose of the feed-forward network in the Transformer?",
+    "relevant_chunk_ids": ["attention_is_all_you_need_15"]
+  },
+  {
+    "question": "What are queries, keys, and values in an attention mechanism?",
+    "relevant_chunk_ids": ["attention_is_all_you_need_9"]
+  },
+  {
+    "question": "What is the mathematical formula for scaled dot-product attention?",
+    "relevant_chunk_ids": ["attention_is_all_you_need_10"]
+  },
+  {
+    "question": "What is the purpose of masking in decoder self-attention?",
+    "relevant_chunk_ids": ["attention_is_all_you_need_8"]
+  },
+  {
+    "question": "What optimizer was used to train the Transformer?",
+    "relevant_chunk_ids": ["attention_is_all_you_need_24"]
+  },
+  {
+    "question": "Which datasets were used to train the Transformer?",
+    "relevant_chunk_ids": ["attention_is_all_you_need_22"]
+  },
+  {
+    "question": "How many attention heads were used in the base Transformer model?",
+    "relevant_chunk_ids": ["attention_is_all_you_need_13"]
+  },
+  {
+    "question": "What BLEU score did the Transformer achieve on the English-German translation task?",
+    "relevant_chunk_ids": ["attention_is_all_you_need_2", "attention_is_all_you_need_29"]
+  },
+  {
+    "question": "How does the computational complexity of self-attention compare with recurrent layers?",
+    "relevant_chunk_ids": ["attention_is_all_you_need_16"]
+  }
+]
